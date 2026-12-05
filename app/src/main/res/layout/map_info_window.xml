@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="280dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_gradient_mint"
+    android:padding="16dp">
+
+    <!-- facility name -->
+    <TextView
+        android:id="@+id/tvInfoName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Facility Name"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#1A3A5C"
+        android:layout_marginBottom="8dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDE8EF"
+        android:layout_marginBottom="8dp" />
+
+    <!-- address -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="4dp">
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:src="@android:drawable/ic_menu_mylocation"
+            app:tint="#2BBFB3" />
+
+        <TextView
+            android:id="@+id/tvInfoAddress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Address here"
+            android:textSize="12sp"
+            android:textColor="#5A7A90"
+            android:layout_marginStart="6dp" />
+
+    </LinearLayout>
+
+    <!-- operating hours -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="4dp">
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:src="@android:drawable/ic_menu_recent_history"
+            app:tint="#2BBFB3" />
+
+        <TextView
+            android:id="@+id/tvInfoHours"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6:00 AM - 10:00 PM"
+            android:textSize="12sp"
+            android:textColor="#5A7A90"
+            android:layout_marginStart="6dp" />
+
+    </LinearLayout>
+
+    <!-- Sports -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:src="@android:drawable/ic_menu_agenda"
+            app:tint="#2BBFB3" />
+
+        <TextView
+            android:id="@+id/tvInfoSports"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sports"
+            android:textSize="12sp"
+            android:textColor="#5A7A90"
+            android:layout_marginStart="6dp" />
+
+    </LinearLayout>
+
+    <!-- View Details Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnInfoViewDetails"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:text="View Details"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        app:backgroundTint="#2BBFB3"
+        app:cornerRadius="20dp" />
+
+</LinearLayout>

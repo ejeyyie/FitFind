@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mapFragment">
+
+    <fragment
+        android:id="@+id/lobbyFragment"
+        android:name="com.fitfind.app.ui.lobby.LobbyFragment"
+        android:label="Lobby">
+        <action
+            android:id="@+id/action_lobbyFragment_to_createLobbyFragment"
+            app:destination="@id/createLobbyFragment" />
+        <action
+            android:id="@+id/action_lobbyFragment_to_findMatchFragment"
+            app:destination="@id/findMatchFragment" />
+        <action
+            android:id="@+id/action_lobbyFragment_to_lobbyDetailFragment"
+            app:destination="@id/lobbyDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/createLobbyFragment"
+        android:name="com.fitfind.app.ui.lobby.CreateLobbyFragment"
+        android:label="Create Lobby" />
+
+    <fragment
+        android:id="@+id/findMatchFragment"
+        android:name="com.fitfind.app.ui.lobby.FindMatchFragment"
+        android:label="Find Match">
+        <action
+            android:id="@+id/action_findMatchFragment_to_findMatchResultFragment"
+            app:destination="@id/findMatchResultFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/findMatchResultFragment"
+        android:name="com.fitfind.app.ui.lobby.FindMatchResultFragment"
+        android:label="Find Match Result">
+        <action
+            android:id="@+id/action_findMatchResultFragment_to_lobbyDetailFragment"
+            app:destination="@id/lobbyDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/facilityDetailFragment"
+        android:name="com.fitfind.app.ui.facility.FacilityDetailFragment"
+        android:label="Facility Detail">
+        <action
+            android:id="@+id/action_facilityDetailFragment_to_createLobbyFragment"
+            app:destination="@id/createLobbyFragment" />
+        <action
+            android:id="@+id/action_facilityDetailFragment_to_lobbyDetailFragment"
+            app:destination="@id/lobbyDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/lobbyDetailFragment"
+        android:name="com.fitfind.app.ui.lobby.LobbyDetailFragment"
+        android:label="Lobby Detail" />
+
+    <fragment android:id="@+id/profileFragment" android:name="com.fitfind.app.ui.profile.ProfileFragment" android:label="Profile" />
+    <fragment android:id="@+id/mapFragment" android:name="com.fitfind.app.map.MapFragment" android:label="Map" />
+    <fragment android:id="@+id/recommenderFragment" android:name="com.fitfind.app.ui.recommender.RecommenderFragment" android:label="Facility Recommender" />
+    <fragment android:id="@+id/recommendedFacilitiesFragment" android:name="com.fitfind.app.ui.recommender.RecommendedFacilitiesFragment" android:label="Recommended Facilities" />
+
+</navigation>

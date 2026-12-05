@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitFind</string>
+    <string name="lobby">Lobby</string>
+    <string name="facilities">Facilities</string>
+    <string name="profile">Profile</string>
+</resources>

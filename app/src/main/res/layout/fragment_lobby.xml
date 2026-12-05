@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_gradient_mint">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="24dp">
+
+            <!-- Title -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Available Lobbies"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#1A3A5C"
+                android:gravity="center"
+                android:layout_marginBottom="20dp" />
+
+            <!-- ── Your Lobby Section ── -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your Lobby"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#1A3A5C"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Your Lobby — real card -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardMyLobby"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:visibility="gone"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#FFFFFF">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="12dp">
+                    <TextView
+                        android:id="@+id/tvMySportIcon"
+                        android:layout_width="52dp"
+                        android:layout_height="52dp"
+                        android:gravity="center"
+                        android:text="🏆"
+                        android:textSize="28sp"
+                        android:background="@drawable/bg_circle_gray" />
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp">
+                        <TextView
+                            android:id="@+id/tvMyLobbyName"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="My Lobby"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:textColor="#2BBFB3" />
+                        <TextView
+                            android:id="@+id/tvMyLobbyFacility"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="CKSM Court: Pickleball"
+                            android:textSize="12sp"
+                            android:textColor="#5A7A90" />
+                        <TextView
+                            android:id="@+id/tvMyLobbyDetails"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Casual | Singles | 5:00 PM"
+                            android:textSize="11sp"
+                            android:textColor="#8A9BAD" />
+                        <TextView
+                            android:id="@+id/tvMyLobbyPlayers"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Looking for - 1 Players"
+                            android:textSize="11sp"
+                            android:textColor="#8A9BAD" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Your Lobby — empty state -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardMyLobbyEmpty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:visibility="visible"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#FFFFFF">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="24dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="You don't have an active lobby"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#CDD8E0"
+                        android:layout_marginBottom="4dp" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Press Create Lobby to get started!"
+                        android:textSize="12sp"
+                        android:textColor="#CDD8E0" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!--  Lobbies You've Joined Section  -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lobbies You've Joined"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#1A3A5C"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Joined Lobbies Container — filled dynamically -->
+            <LinearLayout
+                android:id="@+id/joinedLobbiesContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="4dp" />
+
+            <!-- Joined Lobbies — empty state -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardJoinedLobbiesEmpty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:visibility="visible"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#FFFFFF">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="24dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="You haven't joined any lobbies"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#CDD8E0"
+                        android:layout_marginBottom="4dp" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Press Find a Match to join one!"
+                        android:textSize="12sp"
+                        android:textColor="#CDD8E0" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- ── Other's Lobby Section ── -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Other's Lobby"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#1A3A5C"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Progress Bar -->
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:visibility="gone" />
+
+            <!-- Lobby Items Container -->
+            <LinearLayout
+                android:id="@+id/lobbiesContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Other's Lobby — empty state -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardLobbiesEmpty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:visibility="gone"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#FFFFFF">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="32dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="No active lobbies right now"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#CDD8E0"
+                        android:layout_marginBottom="4dp" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Check back later or create your own!"
+                        android:textSize="12sp"
+                        android:textColor="#CDD8E0" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Bottom Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCreateLobby"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="Create Lobby"
+                    android:textColor="#2BBFB3"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    app:strokeColor="#2BBFB3"
+                    app:strokeWidth="1.5dp"
+                    app:cornerRadius="25dp" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnFindMatch"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="1"
+                    android:text="Find a Match"
+                    android:textColor="#FFFFFF"
+                    app:backgroundTint="@null"
+                    android:background="@drawable/bg_button_teal_gradient"
+                    app:cornerRadius="25dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

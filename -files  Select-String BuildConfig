@@ -1,0 +1,12 @@
+[33mcommit a62c70d09e7077daf75ef41bbd19861582ea66f3[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Merge: 2ad487e 54d3b9e
+Author: Eric-Tividad <evtividad@feualabang.edu.ph>
+Date:   Sat Dec 5 15:50:48 2026 +0800
+
+    Merge branch 'main' of https://github.com/ejeyyie/FitFind
+    
+    # Conflicts:
+    #       README.md
+
+ README.md | 19 [32m++[m[31m-----------------[m
+ 1 file changed, 2 insertions(+), 17 deletions(-)

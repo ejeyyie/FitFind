@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_gradient_mint">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="24dp">
+
+            <!-- Back Button -->
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_arrow_back"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select your sports"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#1A3A5C"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Sports Grid (3 columns) -->
+            <GridLayout
+                android:id="@+id/sportGrid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="3"
+                android:rowCount="3"
+                android:layout_marginBottom="24dp">
+
+                <!-- Badminton -->
+                <LinearLayout
+                    android:id="@+id/sportBadminton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_sport_item"
+                    android:layout_margin="6dp">
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="🏸"
+                        android:textSize="24sp"
+                        android:gravity="center" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Badminton"
+                        android:textSize="11sp"
+                        android:textColor="#1A3A5C"
+                        android:layout_marginTop="4dp" />
+                </LinearLayout>
+
+                <!-- Basketball -->
+                <LinearLayout
+                    android:id="@+id/sportBasketball"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_sport_item"
+                    android:layout_margin="6dp">
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="🏀"
+                        android:textSize="24sp"
+                        android:gravity="center" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Basketball"
+                        android:textSize="11sp"
+                        android:textColor="#1A3A5C"
+                        android:layout_marginTop="4dp" />
+                </LinearLayout>
+
+                <!-- Billiards -->
+                <LinearLayout
+                    android:id="@+id/sportBilliards"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_sport_item"
+                    android:layout_margin="6dp">
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="🎱"
+                        android:textSize="24sp"
+                        android:gravity="center" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Billiards"
+                        android:textSize="11sp"
+                        android:textColor="#1A3A5C"
+                        android:layout_marginTop="4dp" />
+                </LinearLayout>
+
+                <!-- Bowling -->
+                <LinearLayout
+                    android:id="@+id/sportBowling"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_sport_item"
+                    android:layout_margin="6dp">
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="🎳"
+                        android:textSize="24sp"
+                        android:gravity="center" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Bowling"
+                        android:textSize="11sp"
+                        android:textColor="#1A3A5C"
+                        android:layout_marginTop="4dp" />
+                </LinearLayout>
+
+                <!-- Football -->
+                <LinearLayout
+                    android:id="@+id/sportFootball"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_sport_item"
+                    android:layout_margin="6dp">
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="⚽"
+                        android:textSize="24sp"
+                        android:gravity="center" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Football"
+                        android:textSize="11sp"
+                        android:textColor="#1A3A5C"
+                        android:layout_marginTop="4dp" />
+                </LinearLayout>
+
+                <!-- Pickleball -->
+                <LinearLayout
+                    android:id="@+id/sportPickleball"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_sport_item"
+                    android:layout_margin="6dp">
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="🏓"
+                        android:textSize="24sp"
+                        android:gravity="center" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pickleball"
+                        android:textSize="11sp"
+                        android:textColor="#1A3A5C"
+                        android:layout_marginTop="4dp" />
+                </LinearLayout>
+
+                <!-- Tennis -->
+                <LinearLayout
+                    android:id="@+id/sportTennis"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_sport_item"
+                    android:layout_margin="6dp">
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="🎾"
+                        android:textSize="24sp"
+                        android:gravity="center" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tennis"
+                        android:textSize="11sp"
+                        android:textColor="#1A3A5C"
+                        android:layout_marginTop="4dp" />
+                </LinearLayout>
+
+                <!-- Volleyball -->
+                <LinearLayout
+                    android:id="@+id/sportVolleyball"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:background="@drawable/bg_sport_item"
+                    android:layout_margin="6dp">
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="🏐"
+                        android:textSize="24sp"
+                        android:gravity="center" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Volleyball"
+                        android:textSize="11sp"
+                        android:textColor="#1A3A5C"
+                        android:layout_marginTop="4dp" />
+                </LinearLayout>
+
+            </GridLayout>
+
+            <!-- Skill Level Label -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Skill Level"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#1A3A5C"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Skill Level Chips -->
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupSkill"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:singleSelection="true"
+                app:selectionRequired="true"
+                android:layout_marginBottom="24dp">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipBeginner"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Beginner"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    app:chipBackgroundColor="@drawable/chip_selector"
+                    app:chipStrokeWidth="1dp"
+                    app:chipStrokeColor="#CCDDEE"
+                    android:textColor="@drawable/chip_text_collector" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipIntermediate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Intermediate"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    app:chipBackgroundColor="@drawable/chip_selector"
+                    app:chipStrokeWidth="1dp"
+                    app:chipStrokeColor="#CCDDEE"
+                    android:textColor="@drawable/chip_text_collector" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipPro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pro"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    app:chipBackgroundColor="@drawable/chip_selector"
+                    app:chipStrokeWidth="1dp"
+                    app:chipStrokeColor="#CCDDEE"
+                    android:textColor="@drawable/chip_text_collector" />
+
+            </com.google.android.material.chip.ChipGroup>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Sign Up Button pinned at bottom -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSignUp"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginBottom="24dp"
+        android:layout_marginTop="8dp"
+        android:text="Sign Up"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:backgroundTint="@null"
+        android:background="@drawable/bg_button_teal_gradient"
+        app:cornerRadius="26dp" />
+
+</LinearLayout>
