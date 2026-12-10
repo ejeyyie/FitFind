@@ -26,20 +26,20 @@ Supported sports:
 <p align="center">
 <img src="images/login.png" width="199">
 <img src="images/regis.png" width="200">
-<img src="images/skill_quiz.png" width="200">
+<img src="images/skill_quiz.png" width="198">
 </p>
 
 - **Map View**: an interactive Google Map showing your location and nearby sports facilities.
 
 <p align="center">
 <img src="images/map.png" width="200">
-<img src="images/facility_tapped.png" width="199">
+<img src="images/facility_tapped.png" width="198">
 </p>
 
 - **Recommend Facility**: pick a sport, time, and maximum distance to get ranked facility recommendations on a map.
 
 <p align="center">
-<img src="images/recommend.png" width="200">
+<img src="images/recommend.png" width="197">
 <img src="images/recommend_results.png" width="200">
 </p>
 
@@ -47,7 +47,7 @@ Supported sports:
 
 <p align="center">
 <img src="images/facility.png" width="200">
-<img src="images/routes.png" width="200">|
+<img src="images/routes.png" width="199">|
 </p>
 
 - **Lobby Management**: create your own lobby, join others, and close or delete lobbies you host.
@@ -56,29 +56,35 @@ Supported sports:
 
 | Lobby list | Create lobby | Join lobby |
 |:---:|:---:|:---:|
-| <img src="images/lobbypage.png" width="250"> | <img src="images/create_lobb.png" width="250"> | <img src="images/join.png" width="250"> |
+| <img src="images/lobbypage.png" width="250"> | <img src="images/create_lobb.png" width="253"> | <img src="images/join.png" width="250"> |
 
 | Leave lobby | Close lobby |
 |:---:|:---:|
-| <img src="images/leave.png" width="200"> | <img src="images/close.png" width="200"> |
+| <img src="images/leave.png" width="200"> | <img src="images/close.png" width="203"> |
 </div>
 
 - **Find Players**: set your sport, game mode, format, and schedule to get lobbies ranked by how well they match you, including your skill level.
 
 <p align="center">
-<img src="images/find.png" width="200">
+<img src="images/find.png" width="198">
 <img src="images/findresults.png" width="200">
 </p>
 
 ## Tech Stack
-| Layer                | Technology                          |
-|----------------------|-------------------------------------|
+
+<div align="center">
+
+| Layer | Technology |
+|:---|:---|
 | Frontend Development | Kotlin, Android Studio, Android SDK |
-| Maps and Routing     | Google Maps SDK, Google Routes API  |
-| Backend              | FastAPI (Python), hosted on Render  |
-| Database             | Firebase Firestore                  |
-| Images               | Cloudinay                           |
-| Design               | Figma                               |
+| Maps and Routing | Google Maps SDK, Google Routes API |
+| Backend | FastAPI (Python), hosted on Render |
+| Database | Firebase Firestore |
+| Images | Cloudinary |
+| Design | Figma |
+
+</div>                     
+
 
 ## System Architecture
 FitFind uses a layered client-server architecture:
