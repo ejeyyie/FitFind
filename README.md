@@ -23,42 +23,52 @@ Supported sports:
 ## Features and Screenshots
 - **Registration with a skill level quiz**: a 10-question quiz classifies players as Beginner, Intermediate, or Advanced, and the result is saved to their profile.
 
-| | | |
-|:---:|:---:|:---:|
-| <img src="images/login.png" width="200"> | <img src="images/regis.png" width="200"> | <img src="images/skill_quiz.png" width="200"> |
+<p align="center">
+<img src="images/login.png" width="199">
+<img src="images/regis.png" width="200">
+<img src="images/skill_quiz.png" width="200">
+</p>
 
 - **Map View**: an interactive Google Map showing your location and nearby sports facilities.
 
-| | | 
-|:---:|:---:|
-|<img src="images/map.png" width="200">|<img src="images/facility_tapped.png" width="199">|
+<p align="center">
+<img src="images/map.png" width="200">
+<img src="images/facility_tapped.png" width="199">
+</p>
 
 - **Recommend Facility**: pick a sport, time, and maximum distance to get ranked facility recommendations on a map.
 
-| | | 
-|:---:|:---:|
-|<img src="images/recommend.png" width="200">|<img src="images/recommend_results.png" width="200">|
+<p align="center">
+<img src="images/recommend.png" width="200">
+<img src="images/recommend_results.png" width="200">
+</p>
 
 - **View Route**: road directions to a facility via the Google Routes API.
 
-| | | 
-|:---:|:---:|
-|<img src="images/facility.png" width="200">|<img src="images/routes.png" width="200">|
+<p align="center">
+<img src="images/facility.png" width="200">
+<img src="images/routes.png" width="200">|
+</p>
 
 - **Lobby Management**: create your own lobby, join others, and close or delete lobbies you host.
 
-| | | |
+<div align="center">
+
+| Lobby list | Create lobby | Join lobby |
 |:---:|:---:|:---:|
 | <img src="images/lobbypage.png" width="250"> | <img src="images/create_lobb.png" width="250"> | <img src="images/join.png" width="250"> |
-| Lobby list | Create lobby | Join lobby |
-| <img src="images/leave.png" width="250"> | <img src="images/close.png" width="250"> | |
-| Leave lobby | Close lobby | |
+
+| Leave lobby | Close lobby |
+|:---:|:---:|
+| <img src="images/leave.png" width="200"> | <img src="images/close.png" width="200"> |
+</div>
 
 - **Find Players**: set your sport, game mode, format, and schedule to get lobbies ranked by how well they match you, including your skill level.
 
-| | | 
-|:---:|:---:|
-|<img src="images/find.png" width="200">|<img src="images/findresults.png" width="200">|
+<p align="center">
+<img src="images/find.png" width="200">
+<img src="images/findresults.png" width="200">
+</p>
 
 ## Tech Stack
 | Layer                | Technology                          |
@@ -79,7 +89,9 @@ The backend services are its User Authentication, Facility Recommender, Player-t
 Firestore holds three collections: facilities, users, and lobbies. 
 See the [backend repo](https://github.com/ejeyyie/fitfind-backend) for the algorithms and API details.
 
+<p align="center">
 <img src="images/system_archi_diagram.png" width="500">
+</p>
 
 ## Requirements & Prerequistes
 - Android Studio 
